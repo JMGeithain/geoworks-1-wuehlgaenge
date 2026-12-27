@@ -1,0 +1,5 @@
+format dos com
+option quiet, nodefaultlibs, map=out/wuehl.map
+name out/wuehl.com
+file out/geruest.obj
+file out/wuehl.obj

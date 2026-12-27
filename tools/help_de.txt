@@ -1,0 +1,47 @@
+# Wuehlgaenge Hilfe -> echtes Hilfefenster (tools/gen_helptext.py).
+# "H " Ueberschrift, "T " Text, "B " Aufzaehlung, "C " Fortsetzung einer
+# Aufzaehlung, "S " hervorgehobene Zeile, leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H WORUM GEHT ES?
+T Unter der Wiese sammeln Maulwurf, Hamster, Kaninchen und Dachs Vorräte für
+T den Winter. Wer zuerst genug hat, gewinnt.
+
+H SCHIEBEN
+T Rechts oben liegt das freie Erdstück. Dreh es mit einem Klick und klick dann
+T auf einen Pfeil am Rand. Die ganze Reihe rückt ein Feld weiter. Was am
+T anderen Ende herausfällt, ist das nächste freie Stück. Ein grauer Stein
+T heißt: Hier geht es nicht sofort wieder zurück.
+
+T Tiere auf der Reihe fahren mit. Wer herausfällt, springt vorn wieder hinein.
+
+H LAUFEN
+T Klick auf ein leuchtendes Feld. Dein Tier läuft hin und sammelt alles ein,
+T was auf dem Weg liegt. Mit dem Knopf Bleiben bleibst du stehen.
+
+H VORRÄTE
+T Es liegen immer fünf bereit, und jeder darf jeden nehmen. Jeder zählt eins,
+T die goldene Nuss drei.
+
+H DER REGENWURM
+T Nach jeder Runde dreht er irgendwo ein Erdstück. Unter Neues Spiel lässt er
+T sich schlafen legen.
+
+H MITSPIELER, STÄRKE, ZIEL
+T Spiel, Neues Spiel oder die Taste N öffnet eine Tafel. Namen eintippen (der
+T alte verschwindet dabei); Pfeil auf und ab oder Tab wechselt die Zeile. Der
+T Knopf daneben (oder Pfeil links und rechts) wechselt zwischen Mensch,
+T Computer und fehlt. Darunter stehen die Stärke des Computers, die Zahl der
+T Vorräte und der Regenwurm. Eingabe beginnt das Spiel, Esc bricht ab.
+
+H TASTEN
+B D oder Leertaste: das freie Stück drehen. Das geht auch überall mit der
+C rechten Maustaste.
+B Pfeiltasten und Eingabe: Pfeil oder Feld auswählen und bestätigen.
+B B oder Esc: stehen bleiben. H: Tipp.
+B N: neues Spiel. T: Töne ein oder aus. V: volle Fenstergröße.
+
+H SPIELSTAND
+T Ein angefangenes Spiel geht beim nächsten Start weiter. Spielstand und
+T Optionen stehen in GEOWORKS\STATE\WUEHL.SAV.

@@ -1,0 +1,27 @@
+Wuehlgaenge fuer GeoWorks 1 - Version 1.0
+=========================================
+
+Ein Schiebe-Labyrinth unter der Wiese: Maulwurf, Hamster, Kaninchen und
+Dachs sammeln Vorraete fuer den Winter. Zwei bis vier Spieler, jeder ein
+Mensch oder der Computer.
+
+Installation
+  GeoWorks beenden, WUEHL.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Wuehlgaenge" doppelklicken.
+
+Bedienung
+  Klick auf freies Stueck, D  drehen (auch rechte Maustaste, Leertaste)
+  Klick auf einen Pfeil       Reihe schieben
+  Klick auf leuchtendes Feld  hinlaufen und einsammeln
+  Pfeiltasten, Eingabe        auswaehlen und bestaetigen
+  B, Esc                      stehen bleiben
+  H                           Tipp
+  N                           neues Spiel: Mitspieler, Staerke, Ziel
+  T                           Toene ein / aus
+  V                           volle Fenstergroesse
+  F3                          Verlassen
+
+Ein angefangenes Spiel geht beim naechsten Start weiter.
+Spielstand und Optionen: GEOWORKS\STATE\WUEHL.SAV
+
+Copyright 2026 Johannes Moeller, Apache-Lizenz 2.0.
