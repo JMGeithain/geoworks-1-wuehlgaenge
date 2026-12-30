@@ -1,4 +1,4 @@
-Wuehlgaenge fuer GeoWorks 1 - Version 1.0
+Wuehlgaenge fuer GeoWorks 1 - Version 1.0.1
 =========================================
 
 Ein Schiebe-Labyrinth unter der Wiese: Maulwurf, Hamster, Kaninchen und

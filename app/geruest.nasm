@@ -379,17 +379,18 @@ segment _DATA
 %endmacro
 info_tab:
  INFO 12,6,'W',0x9F,'hlg',0x8A,'nge'
- INFO 12,24,'Version 1.0'
+ INFO 12,24,'Version 1.0.1'
  db 1
  dw 46
- INFO 10,126,'Ein Schiebe-Labyrinth unter der Wiese'
- INFO 10,140,'f',0x9F,'r zwei bis vier Spieler'
- INFO 10,154,'Eigener Code in C und Assembler'
- INFO 10,168,'f',0x9F,'r GeoWorks 1.*'
- INFO 12,190,'2026 ',0xA9,' by M',0x9A,'llerjaner'
- INFO 12,208,'Johannes M',0x9A,'ller, Syhra'
- INFO 10,228,'Apache-Lizenz 2.0'
- INFO 10,242,'Build: 20261227-WUEH1'
+ INFO 10,122,'Ein Schiebe-Labyrinth unter der Wiese'
+ INFO 10,135,'f',0x9F,'r zwei bis vier Spieler'
+ INFO 10,148,'Eigener Code in C und Assembler'
+ INFO 10,161,'f',0x9F,'r GeoWorks 1.*'
+ INFO 12,179,'2026 ',0xA9,' by M',0x9A,'llerjaner'
+ INFO 12,195,'Johannes M',0x9A,'ller, Syhra'
+ INFO 10,214,'Apache-Lizenz 2.0'
+ INFO 10,227,'Build: 20261230-WUEH2'
+ INFO 10,241,'Programmiert mit Hilfe von KI (Muse, ChatGPT und Claude)'
  db 0
 segment _TEXT
 

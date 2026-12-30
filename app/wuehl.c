@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wuehl.c  -  Hauptdatei: Zustand, Eingaben, Spielstand
  *
  *  Ein Schiebespiel unter der Erde: Maulwurf, Hamster, Kaninchen und

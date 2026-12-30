@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wgtafel.c  -  Leiste, Knoepfe, Schilder und Tafel
  *
  *  Alles mit Schrift zeichnet GEOS direkt. Die Leiste oben sagt, wer am

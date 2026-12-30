@@ -102,6 +102,10 @@ def main(binf, mapf, helpd, icond, imgf, out):
                  (0x46,'Optionen'),(0x4c,'Töne ein / aus (T)'),(0x50,'Erreichbare Gänge zeigen ein / aus'),(0x54,'Schmetterling ein / aus'),
                  (0x58,'Kurze Animation ein / aus'),(0x7e,'Hilfe zu Wühlgänge'),(0xa2,'Info über Wühlgänge')): c[k][1] = mon(s, 0)
     c[0xae][1] = mon('Info über Wühlgänge')
+    # Die Ansicht im Info-Dialog ist 300 x 262 Punkte gross (kleinstes und groesstes
+    # Mass). Auf 360 verbreitern, damit die KI-Zeile hineinpasst (info_tab).
+    old, new = struct.pack('<4H', 300, 262, 300, 262), struct.pack('<4H', 360, 262, 360, 262)
+    assert c[0xb2][1].count(old) == 1; c[0xb2][1] = c[0xb2][1].replace(old, new)
     for old, new, s, msg in ((0x38,0x3c,'Tipp geben (H)',0x0c23),(0x3c,0x5c,'Volle Fenstergröße (V)',0x0c24)):
         c[new] = [c[old][0], c[old][1]]; c[new+2] = [2, mon(s, 0)]
         w(new, 20, new+2); w(new, 32, msg); w(old, 12, new)

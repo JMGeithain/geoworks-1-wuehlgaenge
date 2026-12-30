@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wgmal.c  -  Bilder im Speicher zusammensetzen
  *
  *  Ein Stueck Spielfeld entsteht in einem eigenen Speicherblock, ein Byte

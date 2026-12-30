@@ -1,4 +1,4 @@
-# Wühlgänge für GeoWorks 1 – Version 1.0
+# Wühlgänge für GeoWorks 1 – Version 1.0.1
 
 Ein Schiebe-Labyrinth unter der Wiese: Maulwurf, Hamster, Kaninchen und Dachs
 sammeln Vorräte für den Winter. Wer dran ist, schiebt ein Erdstück in eine Reihe,
@@ -73,7 +73,7 @@ aus `~/pcgeos-1-sdk-v2` wird von selbst gefunden.
 sh build.sh            # WUEHL.GEO
 sh build.sh alles      # dazu Bilder und Symbol neu (numpy, pillow, cairocffi)
 sh tests/test.sh       # Emulator-Test (unicorn, pillow), dauert lange
-sh tools/make_release.sh 1.0   # ZIP für ein Release nach out/
+sh tools/make_release.sh 1.0.1   # ZIP für ein Release nach out/
 ```
 
 ## Stand
@@ -85,6 +85,7 @@ Emulator-Test stimmen Schieben und Wege mit einer zweiten Rechnung überein, und
 Computer spielt ganze Partien in Fenstern von 400x300 bis 1911x1010, ohne dass
 Bildreste stehen bleiben. Noch nicht geprüft: Minimieren im echten GeoWorks, echte
 alte Rechner. Die Töne sind noch nicht angehört.
+Das breitere Info-Fenster von 1.0.1 ist bisher nur im Emulator-Test geprüft.
 
 ## Lizenz
 

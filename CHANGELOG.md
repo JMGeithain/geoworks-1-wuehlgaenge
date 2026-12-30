@@ -1,5 +1,12 @@
 # Änderungen
 
+## 1.0.1 – 30. Dezember 2026
+
+Build `20261230-WUEH2`.
+
+- Info-Fenster ergänzt: „Programmiert mit Hilfe von KI (Muse, ChatGPT und Claude)“;
+  es ist dafür etwas breiter
+
 ## 1.0 – 27. Dezember 2026
 
 Erste Fassung für GeoWorks 1.*, Build `20261227-WUEH1`.

@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wgbild.c  -  Wiese, Gaenge und alles, was darauf ist
  *
  *  Je Bild werden zuerst alle geaenderten Rechtecke gesammelt (Dirty);

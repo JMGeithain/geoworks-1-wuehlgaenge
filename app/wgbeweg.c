@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wgbeweg.c  -  alles, was sich bewegt
  *
  *  Tiere in den Gaengen und auf ihren Karten, das fliegende Erdstueck,

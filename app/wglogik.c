@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wglogik.c  -  Spielablauf und Eingaben
  *
  *  Step() rechnet 1/30 Sekunde weiter. Nichts hier zeichnet: Geaenderte

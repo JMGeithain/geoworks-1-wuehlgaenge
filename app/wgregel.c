@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wgregel.c  -  Spielregeln und Computergegner
  *
  *  Reines Rechnen, ohne GEOS. Die Regeln sind dieselben wie in der Fassung

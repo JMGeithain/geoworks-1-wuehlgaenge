@@ -1,6 +1,6 @@
 /***********************************************************************
  *
- *  PROJEKT:   Wuehlgaenge 1.0 fuer GeoWorks 1.*
+ *  PROJEKT:   Wuehlgaenge 1.0.1 fuer GeoWorks 1.*
  *  DATEI:     wgton.c  -  Klaenge ueber den Lautsprecher
  *
  *  Snd(SND_...) beginnt eine Tonfolge, SndStep() spielt sie weiter. Es
